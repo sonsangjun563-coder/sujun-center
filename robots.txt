@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://soospeech.co.kr/sitemap.xml
+
+#DaumWebMasterTool:612c70d82a82e2ae704cac38bfcdb504c4dcc113cf04f5c8d0ab0384b5df1cec:ANvGM16H7lreemQleAEgWQ==
